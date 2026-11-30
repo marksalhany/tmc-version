@@ -1,10 +1,19 @@
 {
-  "latest_version": "1.3.15",
+  "latest_version": "1.3.16",
   "min_supported": "1.3.14",
-  "release_date": "2026-11-27",
-  "notes": "OmniProcessor 1.3.15: screenline / ramp / driveway counts. Load an ATD screenline template or an IDAX driveway in-out workbook and Process writes the ramp deliverables and sends the counts to CountVault.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.15/OmniProcessor.v1.3.15.zip",
+  "release_date": "2026-11-30",
+  "notes": "OmniProcessor 1.3.16: the modern tube reports now print the AM and PM peak hour factor (PHF) beside the AM and PM peak hours, the same number CountVault shows for the count.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.16/OmniProcessor.v1.3.16.zip",
   "changelog": [
+    {
+      "version": "1.3.16",
+      "date": "2026-11-30",
+      "changes": [
+        "Modern tube reports (PDF and Excel) now show the peak hour factor (PHF) beside the AM and PM peak hours, on the summary page and the Overview sheet. PHF = peak hour volume / (4 x the busiest 15 minutes in that hour), on the count's average day. It is the same number CountVault shows for the count. If it cannot be worked out it is left blank (never 0).",
+        "The per-day sheets' Peak Hour Factor now names the hour it belongs to (for example 'Peak Hour Factor (PM peak, this day)'), since that factor is for that single day, not the average day.",
+        "No other number, peak hour, ADT or layout changed in the tube reports. The classic tube reports and every intersection (TMC) report are unchanged."
+      ]
+    },
     {
       "version": "1.3.15",
       "date": "2026-11-27",
@@ -577,8 +586,8 @@
       ]
     }
   ],
-  "sha256": "f8765cc31ab987f988f9c3ea33e6164e4d76b032b849b790b17216c371ce5bf4",
-  "build": "2026-11-28T03:23:56Z",
+  "sha256": "fad65eea59a2f045650d8691e6fe09867bdb3e5d180ea4a26977a97f855fa137",
+  "build": "2026-11-30T18:57:00Z",
   "mandatory": false,
-  "signature": "6b0EyhCS4RDGk3Nu72+uNBF05VIUJLZBQ6sfd0E83/Hm5gVBqXHP3BH+P+QXeTbo7RtE26z3EKxLKDll6pn9CQ=="
+  "signature": "/BTZpp9SDQW0jI0SMmlOOUMbgqhfaq4wGLiW/ALabJCIsOUbYpFVoG4/+1bwYvcu205CADxp4PUznIsaoTwiBQ=="
 }
