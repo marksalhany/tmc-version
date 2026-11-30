@@ -1,10 +1,19 @@
 {
-  "latest_version": "1.3.16",
+  "latest_version": "1.3.17",
   "min_supported": "1.3.14",
   "release_date": "2026-11-30",
-  "notes": "OmniProcessor 1.3.16: the modern tube reports now print the AM and PM peak hour factor (PHF) beside the AM and PM peak hours, the same number CountVault shows for the count.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.16/OmniProcessor.v1.3.16.zip",
+  "notes": "OmniProcessor 1.3.17: the HTML per-site tube report now shows the peak hour factor (PHF) beside its peak hours, and PHF is worked out on the same average day the stored peak hour uses, so it belongs to the hour the reports print.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.17/OmniProcessor.v1.3.17.zip",
   "changelog": [
+    {
+      "version": "1.3.17",
+      "date": "2026-11-30",
+      "changes": [
+        "The interactive HTML per-site tube report now shows the peak hour factor (PHF) beside the AM and PM peak hours: on the headline figures, on the traffic profile chart's peak labels, and by direction. It is the same number CountVault and the modern report show.",
+        "PHF is now worked out on the same average day the stored peak hour is found on (every study day, each 15-minute slot averaged over the dates that counted a vehicle in it, each slot rounded). So the peak hour adds up to the stored peak volume to the vehicle and the factor belongs to the hour the pages and reports print. Counts whose peak hour had 15-minute data but did not quite add up before (a rounding or day-set mismatch) now show PHF instead of a blank. PHF is left blank only when the 15-minute data really is not there.",
+        "No other number, peak hour, ADT or layout changed. The classic tube reports and every intersection (TMC) report are unchanged."
+      ]
+    },
     {
       "version": "1.3.16",
       "date": "2026-11-30",
@@ -586,8 +595,8 @@
       ]
     }
   ],
-  "sha256": "fad65eea59a2f045650d8691e6fe09867bdb3e5d180ea4a26977a97f855fa137",
-  "build": "2026-11-30T18:57:00Z",
+  "sha256": "79cf0899108ee86ad849efc7e8af6ebd80d111655f61a0df64b866982b0e28b5",
+  "build": "2026-11-30T20:44:18Z",
   "mandatory": false,
-  "signature": "/BTZpp9SDQW0jI0SMmlOOUMbgqhfaq4wGLiW/ALabJCIsOUbYpFVoG4/+1bwYvcu205CADxp4PUznIsaoTwiBQ=="
+  "signature": "PSpDqyDEGRPbeaFz1BhG26s87m4yILCe7E0wXtrk1vcfiyGgFeCcNMVeJ+rtP1czJhkMITfGgwd9+WuJjgOlCA=="
 }
