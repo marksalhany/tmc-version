@@ -1,10 +1,24 @@
 {
-  "latest_version": "1.3.20",
+  "latest_version": "1.3.21",
   "min_supported": "1.3.14",
   "release_date": "2026-12-01",
-  "notes": "OmniProcessor 1.3.20: crosswalk counts are labeled Peds + Bikes in Crosswalk everywhere, and screenline, ramp and driveway counts are read, reported and stored correctly.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.20/OmniProcessor.v1.3.20.zip",
+  "notes": "OmniProcessor 1.3.21: the modern TMC report shows the bikes on its diagrams, and every number and heading fits its place.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.21/OmniProcessor.v1.3.21.zip",
   "changelog": [
+    {
+      "version": "1.3.21",
+      "date": "2026-12-01",
+      "changes": [
+        "Modern TMC report, 3-leg and 4-leg: the green crosswalk and bicycle diagram shows the bikes. Before, every bike turn printed 0. It now shows the peak hour, the same numbers as the classic report and the tables beside it.",
+        "Modern TMC report, 5-leg and up: the bike lanes on the diagram show the bikes. Before, they printed 0.",
+        "Modern TMC report, 3-leg: the crosswalk on the side with no street shows its count. Before, it printed 0.",
+        "Modern TMC report, 8-leg: the tables cut off numbers of three and four digits. Every number now fits its column.",
+        "Modern TMC report: numbers no longer print on top of each other on the diagrams, and the 5-leg tables' headings are whole.",
+        "Modern TMC workbook: the count period ends when the count ends, the note at the bottom is whole, and a table no longer starts at the bottom of a page with only its heading.",
+        "Modern TMC PDF and workbook: percentages and peak hour factors round the same way in both.",
+        "Classic reports are unchanged."
+      ]
+    },
     {
       "version": "1.3.20",
       "date": "2026-12-01",
@@ -627,8 +641,8 @@
       ]
     }
   ],
-  "sha256": "d941776b20884987200098af924dd23063972d3cad4bac421ac68ad536165cb9",
-  "build": "2026-12-01T17:16:07Z",
+  "sha256": "c297b717f0c3af72eb4c1cca04a16708ae21791d3eed187d4c21d56c75afc8cb",
+  "build": "2026-12-01T19:00:29Z",
   "mandatory": false,
-  "signature": "CaX3n7/xm+q34fVMQrZ8pf1DfnxFfhPFcjfhU/fn3AV0lMpScI1gHx5rIoK1vvPdduMl9S7ObHsfv+C8L+9kDA=="
+  "signature": "O2V/6xbF8f6/YKoASmtBvq84+lIF3VamYy1WjbDtEiNEUmyW/piUqVx1cNZkoCaTMGwYFR60kBJPK1KleqwcBg=="
 }
