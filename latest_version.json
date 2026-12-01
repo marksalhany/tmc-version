@@ -1,10 +1,20 @@
 {
-  "latest_version": "1.3.22",
+  "latest_version": "1.3.23",
   "min_supported": "1.3.14",
   "release_date": "2026-12-01",
-  "notes": "OmniProcessor 1.3.22: the project summary shows every count's peak hour factor and whole site names on a phone.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.22/OmniProcessor.v1.3.22.zip",
+  "notes": "OmniProcessor 1.3.23: modern Speed reports with 1 or 2 mph bins print a readable PDF (a 3-day report: 26 pages, was 144), and 5-leg reports no longer get a false page-layout warning.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.23/OmniProcessor.v1.3.23.zip",
   "changelog": [
+    {
+      "version": "1.3.23",
+      "date": "2026-12-01",
+      "changes": [
+        "Modern Speed PDF with fine speed bins (1 mph, 2 mph, custom): each day's speed by time table prints whole, a day of 15-minute rows on two pages (midnight to noon, noon to midnight), an hourly day on one. Every count is printed. Speed bins no vehicle fell in on any day are left out at both ends and named under the table. The Excel workbook is unchanged and keeps every bin.",
+        "Those tables shade each count by how busy it is, so the day's speed pattern shows at a glance.",
+        "5-leg intersection reports: the page-layout warning no longer fires on the peak hour summary page, which made some computers render every 5-leg report five times.",
+        "Reports with standard 5 mph bins print exactly as before."
+      ]
+    },
     {
       "version": "1.3.22",
       "date": "2026-12-01",
@@ -650,8 +660,8 @@
       ]
     }
   ],
-  "sha256": "6fac1159ff18e58d9d59f329bf2e084e58ab9f93958d3a9871e3885320503ca7",
-  "build": "2026-12-01T19:41:15Z",
+  "sha256": "1fef6edc12da0c5b36aaa498a25da1aa02047cf819c56f20f7bde62db35445f7",
+  "build": "2026-12-01T22:32:30Z",
   "mandatory": false,
-  "signature": "R41/ONngbxyPrxqzv+J2EEybUTjm5804Z6NqMOEb6JiqKcVMAIKH3ImleZ6IsCVxiG1gHCd0raZhyof+6WuZDA=="
+  "signature": "+0Fv+6FmdaHCbnwBYvaCzjP6AVpokQ1RL5E52LvbKe6bY0FonR8QTYx8kpN46EfoqRkgBBccw78ccre3Y8QiCw=="
 }
