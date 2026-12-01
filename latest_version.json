@@ -1,10 +1,18 @@
 {
-  "latest_version": "1.3.17",
+  "latest_version": "1.3.18",
   "min_supported": "1.3.14",
   "release_date": "2026-11-30",
-  "notes": "OmniProcessor 1.3.17: the HTML per-site tube report now shows the peak hour factor (PHF) beside its peak hours, and PHF is worked out on the same average day the stored peak hour uses, so it belongs to the hour the reports print.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.17/OmniProcessor.v1.3.17.zip",
+  "notes": "OmniProcessor 1.3.18: the tube peak hour factor (PHF) is now worked out from the unrounded average-day 15-minute volumes, so it is accurate on low-volume roads (no more rounding distortion or spurious 1.000s). The peak hours, volumes and every other number are unchanged.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.18/OmniProcessor.v1.3.18.zip",
   "changelog": [
+    {
+      "version": "1.3.18",
+      "date": "2026-11-30",
+      "changes": [
+        "The tube peak hour factor (PHF) is now worked out from the unrounded average-day 15-minute volumes (the sum of the four 15-minute slots in the peak hour divided by 4 times the busiest of them). Before, each 15-minute average was rounded first, which moved PHF noticeably on low-volume roads and made some hours read exactly 1.000. The peak hour, the dates it is averaged over, and the printed volumes are unchanged; only the PHF value is more accurate. PHF is left blank (never 0) only when the hour's 15-minute data really is not there.",
+        "No other number, peak hour, ADT or layout changed. The classic tube reports and every intersection (TMC) report are unchanged."
+      ]
+    },
     {
       "version": "1.3.17",
       "date": "2026-11-30",
@@ -595,8 +603,8 @@
       ]
     }
   ],
-  "sha256": "79cf0899108ee86ad849efc7e8af6ebd80d111655f61a0df64b866982b0e28b5",
-  "build": "2026-11-30T20:44:18Z",
+  "sha256": "5dafb3f32780ccd9db09cf433a2a2d32140e9a24be4c7977bc4d57471fbedcdd",
+  "build": "2026-12-01T00:26:13Z",
   "mandatory": false,
-  "signature": "PSpDqyDEGRPbeaFz1BhG26s87m4yILCe7E0wXtrk1vcfiyGgFeCcNMVeJ+rtP1czJhkMITfGgwd9+WuJjgOlCA=="
+  "signature": "gNbQwJ6PijcoLxKWXcYbd4jQOLym+d566iEF07wgGkD5wF3BXfcEKUlyD2ttFFVvS3AOnpQqxxYR0gBKetgmAg=="
 }
