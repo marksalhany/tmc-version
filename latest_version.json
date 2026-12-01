@@ -1,10 +1,21 @@
 {
-  "latest_version": "1.3.18",
+  "latest_version": "1.3.19",
   "min_supported": "1.3.14",
   "release_date": "2026-11-30",
-  "notes": "OmniProcessor 1.3.18: the tube peak hour factor (PHF) is now worked out from the unrounded average-day 15-minute volumes, so it is accurate on low-volume roads (no more rounding distortion or spurious 1.000s). The peak hours, volumes and every other number are unchanged.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.18/OmniProcessor.v1.3.18.zip",
+  "notes": "OmniProcessor 1.3.19: the peak hour factor (PHF) of tube counts has its own place in the modern PDF and Excel reports, the interactive HTML report, the project summary and the QC map. The numbers are unchanged.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.19/OmniProcessor.v1.3.19.zip",
   "changelog": [
+    {
+      "version": "1.3.19",
+      "date": "2026-11-30",
+      "changes": [
+        "Modern tube volume reports (PDF and Excel): the AM and PM peak hour factor (PHF) has its own box on the first page, instead of the small line under each peak hour.",
+        "Interactive HTML tube report: AM PHF and PM PHF have their own cards.",
+        "QC map: a tube count's window shows AM PHF and PM PHF, and it fits a phone's screen.",
+        "Project summary: a tube count's AM and PM PHF is the number in the PHF column, with the peak volumes under it, and shows under the site name on small screens.",
+        "The PHF numbers, peak hours and volumes are unchanged. The classic tube reports and the intersection (TMC) reports are unchanged."
+      ]
+    },
     {
       "version": "1.3.18",
       "date": "2026-11-30",
@@ -603,8 +614,8 @@
       ]
     }
   ],
-  "sha256": "5dafb3f32780ccd9db09cf433a2a2d32140e9a24be4c7977bc4d57471fbedcdd",
-  "build": "2026-12-01T00:26:13Z",
+  "sha256": "50cdcbd44f9c05f793348a86eba42971a33fb86b4fa1f1a5ae6b81a8a8608ad9",
+  "build": "2026-12-01T07:48:17Z",
   "mandatory": false,
-  "signature": "gNbQwJ6PijcoLxKWXcYbd4jQOLym+d566iEF07wgGkD5wF3BXfcEKUlyD2ttFFVvS3AOnpQqxxYR0gBKetgmAg=="
+  "signature": "hhvtlm5FSh+WlhCiLVbrrQ/ne+6IBRkGfBtJyQacfvUQz46YSTdpy7avb/FIZ1//NysN5wPYvj6neOv0dkljDQ=="
 }
