@@ -1,10 +1,19 @@
 {
-  "latest_version": "1.3.23",
+  "latest_version": "1.3.24",
   "min_supported": "1.3.14",
   "release_date": "2026-12-01",
-  "notes": "OmniProcessor 1.3.23: modern Speed reports with 1 or 2 mph bins print a readable PDF (a 3-day report: 26 pages, was 144), and 5-leg reports no longer get a false page-layout warning.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.23/OmniProcessor.v1.3.23.zip",
+  "notes": "OmniProcessor 1.3.24: CountVault's reports of vehicle-by-vehicle tube counts now print exactly the count's own speed figures.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.24/OmniProcessor.v1.3.24.zip",
   "changelog": [
+    {
+      "version": "1.3.24",
+      "date": "2026-12-01",
+      "changes": [
+        "A tube count processed from a vehicle-by-vehicle (Individual) report is stored on CountVault as its vehicles. CountVault's reports of it now print the same mean speed, pace, standard deviation and share over the posted limit as the count's page and the report made on the desktop. Before, they were drawn from a 15-minute summary and could differ slightly (a vehicle recorded at exactly the limit counted as over it).",
+        "With Remove high speed outliers on, CountVault's copy of the count carries the moved vehicles too.",
+        "Reports made on the desktop are unchanged."
+      ]
+    },
     {
       "version": "1.3.23",
       "date": "2026-12-01",
@@ -660,8 +669,8 @@
       ]
     }
   ],
-  "sha256": "1fef6edc12da0c5b36aaa498a25da1aa02047cf819c56f20f7bde62db35445f7",
-  "build": "2026-12-01T22:32:30Z",
+  "sha256": "23638e4fb332d895e7584b9ca8aa3b1f73ee8f7180dd26df3e750178c639ec49",
+  "build": "2026-12-01T23:50:14Z",
   "mandatory": false,
-  "signature": "+0Fv+6FmdaHCbnwBYvaCzjP6AVpokQ1RL5E52LvbKe6bY0FonR8QTYx8kpN46EfoqRkgBBccw78ccre3Y8QiCw=="
+  "signature": "sQ/QsW0nHEq0COcpwyV4poYqqMs0h88CuGr8RlZlmTJ8exSjsP1fNJiW5Lo3fAXO0jhYqItEVtySY4JQ2v1ADQ=="
 }
