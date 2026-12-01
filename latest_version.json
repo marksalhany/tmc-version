@@ -1,10 +1,19 @@
 {
-  "latest_version": "1.3.21",
+  "latest_version": "1.3.22",
   "min_supported": "1.3.14",
   "release_date": "2026-12-01",
-  "notes": "OmniProcessor 1.3.21: the modern TMC report shows the bikes on its diagrams, and every number and heading fits its place.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.21/OmniProcessor.v1.3.21.zip",
+  "notes": "OmniProcessor 1.3.22: the project summary shows every count's peak hour factor and whole site names on a phone.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.22/OmniProcessor.v1.3.22.zip",
   "changelog": [
+    {
+      "version": "1.3.22",
+      "date": "2026-12-01",
+      "changes": [
+        "Project summary on a phone: intersections and screenline counts show the peak hour factor (PHF) under the site's name, as tube counts did. A site counted on several days shows each day's.",
+        "Project summary on a phone: site names wrap instead of being cut off, and the intersection hours bar has the page's side margin.",
+        "Reports are unchanged from 1.3.21."
+      ]
+    },
     {
       "version": "1.3.21",
       "date": "2026-12-01",
@@ -641,8 +650,8 @@
       ]
     }
   ],
-  "sha256": "c297b717f0c3af72eb4c1cca04a16708ae21791d3eed187d4c21d56c75afc8cb",
-  "build": "2026-12-01T19:00:29Z",
+  "sha256": "6fac1159ff18e58d9d59f329bf2e084e58ab9f93958d3a9871e3885320503ca7",
+  "build": "2026-12-01T19:41:15Z",
   "mandatory": false,
-  "signature": "O2V/6xbF8f6/YKoASmtBvq84+lIF3VamYy1WjbDtEiNEUmyW/piUqVx1cNZkoCaTMGwYFR60kBJPK1KleqwcBg=="
+  "signature": "R41/ONngbxyPrxqzv+J2EEybUTjm5804Z6NqMOEb6JiqKcVMAIKH3ImleZ6IsCVxiG1gHCd0raZhyof+6WuZDA=="
 }
