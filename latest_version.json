@@ -1,10 +1,23 @@
 {
-  "latest_version": "1.3.19",
+  "latest_version": "1.3.20",
   "min_supported": "1.3.14",
-  "release_date": "2026-11-30",
-  "notes": "OmniProcessor 1.3.19: the peak hour factor (PHF) of tube counts has its own place in the modern PDF and Excel reports, the interactive HTML report, the project summary and the QC map. The numbers are unchanged.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.19/OmniProcessor.v1.3.19.zip",
+  "release_date": "2026-12-01",
+  "notes": "OmniProcessor 1.3.20: crosswalk counts are labeled Peds + Bikes in Crosswalk everywhere, and screenline, ramp and driveway counts are read, reported and stored correctly.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.20/OmniProcessor.v1.3.20.zip",
   "changelog": [
+    {
+      "version": "1.3.20",
+      "date": "2026-12-01",
+      "changes": [
+        "Crosswalk counts say what they hold: Peds + Bikes in Crosswalk, in the classic and modern reports, the interactive HTML report, the project summary, the GIS key and the History page.",
+        "Modern TMC report: the crosswalk numbers now include the bikes in the crosswalk, the same numbers as the classic report. Classic report numbers are unchanged.",
+        "Screenline, ramp and driveway workbooks: two-direction workbooks, a sheet per day, 5-minute bins and counts past midnight are read. Before, the second direction of a two-direction workbook was counted as heavy vehicles. A workbook that cannot be read whole is refused with the reason.",
+        "A job with only screenline, ramp or driveway counts can be processed. Process asks first about a count with no map pin, and the Rainbow check, project map, output folder and project summary cover these counts.",
+        "A screenline count only takes a map pin with its own site number and street, so driveway B1 can no longer get intersection 1's pin.",
+        "Ramp and driveway reports: the layout of the reports we deliver, a sheet for each direction, and a PDF that prints the same.",
+        "Vehicle counts of intersections and tubes are unchanged."
+      ]
+    },
     {
       "version": "1.3.19",
       "date": "2026-11-30",
@@ -614,8 +627,8 @@
       ]
     }
   ],
-  "sha256": "50cdcbd44f9c05f793348a86eba42971a33fb86b4fa1f1a5ae6b81a8a8608ad9",
-  "build": "2026-12-01T07:48:17Z",
+  "sha256": "d941776b20884987200098af924dd23063972d3cad4bac421ac68ad536165cb9",
+  "build": "2026-12-01T17:16:07Z",
   "mandatory": false,
-  "signature": "hhvtlm5FSh+WlhCiLVbrrQ/ne+6IBRkGfBtJyQacfvUQz46YSTdpy7avb/FIZ1//NysN5wPYvj6neOv0dkljDQ=="
+  "signature": "CaX3n7/xm+q34fVMQrZ8pf1DfnxFfhPFcjfhU/fn3AV0lMpScI1gHx5rIoK1vvPdduMl9S7ObHsfv+C8L+9kDA=="
 }
