@@ -1,10 +1,18 @@
 {
-  "latest_version": "1.3.26",
+  "latest_version": "1.3.27",
   "min_supported": "1.3.14",
   "release_date": "2026-12-01",
-  "notes": "OmniProcessor 1.3.26: plainer wording in the windows, tips and messages. Nothing else changed.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.26/OmniProcessor.v1.3.26.zip",
+  "notes": "OmniProcessor 1.3.27: the rest of the plainer wording in tips, notes and messages. Nothing else changed.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.27/OmniProcessor.v1.3.27.zip",
   "changelog": [
+    {
+      "version": "1.3.27",
+      "date": "2026-12-01",
+      "changes": [
+        "The rest of the plainer wording: a few more tips and help notes in the tube editor, the speed limit and map notes and the GIS export notes.",
+        "No number, report layout or setting changed."
+      ]
+    },
     {
       "version": "1.3.26",
       "date": "2026-12-01",
@@ -691,8 +699,8 @@
       ]
     }
   ],
-  "sha256": "f6ac5c6e6a33f9d18443ee70038c6e9605dc4e25d6929c6cb021302b88cb9774",
-  "build": "2026-12-02T04:15:03Z",
+  "sha256": "445b7d59790d55c4a39fb880dc35329b47daa37ee4b023d1c050f575e648d23b",
+  "build": "2026-12-02T04:50:01Z",
   "mandatory": false,
-  "signature": "ML6GQ5TxDDSnY1k5Kbs14aYN9YFzMGS0b03LQkNm0XJvIG/PyMzFGjoOReMgv15zMYJO2BLhE0H8+KxTO7oVAw=="
+  "signature": "Fr5cLAQZPidpGsNXKiYpHoKL07ZWmvi9rGOT6QoPNB6wtaiJdd0suSi+PF+6I/01DzkSKUUzhjqUveRdT1abDQ=="
 }
