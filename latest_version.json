@@ -1,10 +1,19 @@
 {
-  "latest_version": "1.3.25",
+  "latest_version": "1.3.26",
   "min_supported": "1.3.14",
   "release_date": "2026-12-01",
-  "notes": "OmniProcessor 1.3.25: cleaner modern tube reports. Every table line is whole, statistics and speeding facts are laid out as one aligned table, and frames have full corners.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.25/OmniProcessor.v1.3.25.zip",
+  "notes": "OmniProcessor 1.3.26: plainer wording in the windows, tips and messages. Nothing else changed.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.26/OmniProcessor.v1.3.26.zip",
   "changelog": [
+    {
+      "version": "1.3.26",
+      "date": "2026-12-01",
+      "changes": [
+        "Plainer wording in OmniProcessor's windows, tips, warnings and help notes. Short sentences, no dashes or semicolons.",
+        "The same for the notes in the GIS key workbook, the project summary and the system peak page.",
+        "No number, report layout or setting changed."
+      ]
+    },
     {
       "version": "1.3.25",
       "date": "2026-12-01",
@@ -682,8 +691,8 @@
       ]
     }
   ],
-  "sha256": "c9252ccc8c176828bf6974162c2a15b303151d4cd7c205620c92733b93266318",
-  "build": "2026-12-02T02:14:52Z",
+  "sha256": "f6ac5c6e6a33f9d18443ee70038c6e9605dc4e25d6929c6cb021302b88cb9774",
+  "build": "2026-12-02T04:15:03Z",
   "mandatory": false,
-  "signature": "vmksYzXtpXEDoVP6+sWg2qUJXE7u7J5hTlN2O5UC+qhJwia3f7iWkb1ubHZeJ4jGKf5Q1tYz+RZdOWwvH1Q1AQ=="
+  "signature": "ML6GQ5TxDDSnY1k5Kbs14aYN9YFzMGS0b03LQkNm0XJvIG/PyMzFGjoOReMgv15zMYJO2BLhE0H8+KxTO7oVAw=="
 }
