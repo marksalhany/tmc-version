@@ -1,10 +1,18 @@
 {
-  "latest_version": "1.3.27",
+  "latest_version": "1.3.28",
   "min_supported": "1.3.14",
-  "release_date": "2026-12-01",
-  "notes": "OmniProcessor 1.3.27: the rest of the plainer wording in tips, notes and messages. Nothing else changed.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.27/OmniProcessor.v1.3.27.zip",
+  "release_date": "2026-12-02",
+  "notes": "OmniProcessor 1.3.28: a tube within 10% of its video count no longer gets a volume factor suggested.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.28/OmniProcessor.v1.3.28.zip",
   "changelog": [
+    {
+      "version": "1.3.28",
+      "date": "2026-12-02",
+      "changes": [
+        "The volume factor check measures a tube against the video count the way the 10% rule does. A tube 9% under no longer gets a factor suggested.",
+        "The Factor tab says a factor is optional for a tube within 10%."
+      ]
+    },
     {
       "version": "1.3.27",
       "date": "2026-12-01",
@@ -699,8 +707,8 @@
       ]
     }
   ],
-  "sha256": "445b7d59790d55c4a39fb880dc35329b47daa37ee4b023d1c050f575e648d23b",
-  "build": "2026-12-02T04:50:01Z",
+  "sha256": "bddbaa77de980715d95feea9ce407c85e93fa07a9b5aefc1be59003788796030",
+  "build": "2026-12-03T00:05:22Z",
   "mandatory": false,
-  "signature": "Fr5cLAQZPidpGsNXKiYpHoKL07ZWmvi9rGOT6QoPNB6wtaiJdd0suSi+PF+6I/01DzkSKUUzhjqUveRdT1abDQ=="
+  "signature": "d7G/rKKxGDGmg1s43RpGts9CW8vHUUETvUV/3dhOrusK5qcQzI79+KnmbXlE37irAJGOcLS4XfyU/XVrO0f/Aw=="
 }
