@@ -1,10 +1,21 @@
 {
-  "latest_version": "1.3.30",
+  "latest_version": "1.3.31",
   "min_supported": "1.3.14",
   "release_date": "2026-12-03",
-  "notes": "OmniProcessor 1.3.30: turning a TMC site no longer drops crosswalk counts on a leg with no street name.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.30/OmniProcessor.v1.3.30.zip",
+  "notes": "OmniProcessor 1.3.31: Fehr & Peers workbooks for TMC counts. Crosswalks counted once in files that fill Combined.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.31/OmniProcessor.v1.3.31.zip",
   "changelog": [
+    {
+      "version": "1.3.31",
+      "date": "2026-12-03",
+      "changes": [
+        "A new Output choice on the Process page, Fehr & Peers. It writes the F&P TMC workbook for each count. It matches the NorCal macro's file.",
+        "Type the City and County for the sheet's Jurisdiction line. The county typed for a city is filled in next time.",
+        "Tick Also write the regular reports to get the usual reports too. The workbooks then go in a Fehr & Peers folder.",
+        "CountVault offers each count's Fehr & Peers workbook in its Download menus.",
+        "A raw file that fills the crosswalk Combined column had every crossing counted twice. Each crossing counts once now."
+      ]
+    },
     {
       "version": "1.3.30",
       "date": "2026-12-03",
@@ -723,8 +734,8 @@
       ]
     }
   ],
-  "sha256": "bc23c41c260206e8cba04b4a67b8eebb296661609228586c07e6f71ae34ab66a",
-  "build": "2026-12-03T18:53:58Z",
+  "sha256": "55a98d141be82812896019f1d147c19d22d8e3debdb094eb785046ce22b2363b",
+  "build": "2026-12-04T01:00:48Z",
   "mandatory": false,
-  "signature": "xxCHXw+V6gsmxen+7yKMriJH5+os6bvxmSLUPbXbzaVbIeZ9Phqq6fulMhWwIip6XJFEbPzhActXfXAdQBKhDw=="
+  "signature": "/a+qRtQn3HXaRHQji+S/pMctT9NN2ukMlDHtFoaSzzpHWMxHknA+WUMBNWB89l0Ug5PXlJUCc1F8p2wNQOtTAg=="
 }
