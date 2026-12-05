@@ -1,10 +1,18 @@
 {
-  "latest_version": "1.3.34",
+  "latest_version": "1.3.35",
   "min_supported": "1.3.14",
   "release_date": "2026-12-04",
-  "notes": "OmniProcessor 1.3.34: a patched tube count is stored with its whole days.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.34/OmniProcessor.v1.3.34.zip",
+  "notes": "OmniProcessor 1.3.35: a tube count with nearly all its traffic in one direction stops Process until you choose one-way or two-way.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.35/OmniProcessor.v1.3.35.zip",
   "changelog": [
+    {
+      "version": "1.3.35",
+      "date": "2026-12-04",
+      "changes": [
+        "A tube count with 10% or less of its traffic in one direction is not processed until you choose for the site. Pick the one direction for a one-way street. Pick Both directions when the street is two-way and the count is right.",
+        "Process names each such site and stops before anything is written."
+      ]
+    },
     {
       "version": "1.3.34",
       "date": "2026-12-04",
@@ -765,8 +773,8 @@
       ]
     }
   ],
-  "sha256": "54cc2d37ef13f009eb206bc8b86d663f2834895ba49011f18d74c42aa0583a9b",
-  "build": "2026-12-05T06:23:11Z",
+  "sha256": "3da3a79388d3d2e2af951799ada73126c2233f9fe32a788861d8af78fe12a16c",
+  "build": "2026-12-05T07:06:05Z",
   "mandatory": false,
-  "signature": "HWCOzGg+IoTFvpc3W6+4dA+JxkxTaygdgVl72s7EhjA8I4YAHdJ9CSAFlfxoDayEYw0b/TRGUwFVMOjDO0r9BQ=="
+  "signature": "XC6NNQL9WBiZDlnawlYGe9Z7m5oJmcD6NmE4GtXBRuHAmVFlWVJ9JK0yepkkq8IKLxHANpq094Vm3cCsBaJ2Dw=="
 }
