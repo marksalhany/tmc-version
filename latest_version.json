@@ -1,10 +1,24 @@
 {
-  "latest_version": "1.3.31",
+  "latest_version": "1.3.32",
   "min_supported": "1.3.14",
-  "release_date": "2026-12-03",
-  "notes": "OmniProcessor 1.3.31: Fehr & Peers workbooks for TMC counts. Crosswalks counted once in files that fill Combined.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.31/OmniProcessor.v1.3.31.zip",
+  "release_date": "2026-12-04",
+  "notes": "OmniProcessor 1.3.32: the modern TMC report's All Vehicles table shows heavy vehicles for the whole count. Fixes to figures on the classic TMC and tube reports.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.32/OmniProcessor.v1.3.32.zip",
   "changelog": [
+    {
+      "version": "1.3.32",
+      "date": "2026-12-04",
+      "changes": [
+        "The modern TMC report's Count Summaries table shows Heavy Vehicles and HV % for the whole count. It printed the peak hour's numbers before.",
+        "The heavy vehicle percent at the top of the modern report is for the whole count too.",
+        "Classic TMC reports count a School Buses or Articulated Trucks sheet as heavy vehicles.",
+        "Classic 6-leg reports of 2 hours print their own Count Total. They printed the template's.",
+        "A leg with no street prints N/A on every layout. Rolling Hour shows only over a full hour with no gap.",
+        "A bike sheet with a misspelled name is read as bikes.",
+        "Classic tube reports: the date range covers the counted days. Average day totals and shares come from the real averages. An Individual report no longer loses a day.",
+        "Modern tube reports: averages round half up like the macro. Speed figures on 15 minute files are MetroCount's own. The 10 mph pace is closer to the real one."
+      ]
+    },
     {
       "version": "1.3.31",
       "date": "2026-12-03",
@@ -734,8 +748,8 @@
       ]
     }
   ],
-  "sha256": "55a98d141be82812896019f1d147c19d22d8e3debdb094eb785046ce22b2363b",
-  "build": "2026-12-04T01:00:48Z",
+  "sha256": "ad8173f4390106ef1666e67b57d05b04682941019bf15f97a17caa771180d18b",
+  "build": "2026-12-05T00:14:26Z",
   "mandatory": false,
-  "signature": "/a+qRtQn3HXaRHQji+S/pMctT9NN2ukMlDHtFoaSzzpHWMxHknA+WUMBNWB89l0Ug5PXlJUCc1F8p2wNQOtTAg=="
+  "signature": "fBh8WRdH4tJVsnwZZwRtFsdNJjiUTRDHe6cTFbF32O+LGmLU6rhDhlY4zJFHbEACczfVSzmreT4FdGYtl6K5BQ=="
 }
