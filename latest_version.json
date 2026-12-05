@@ -1,10 +1,17 @@
 {
-  "latest_version": "1.3.33",
+  "latest_version": "1.3.34",
   "min_supported": "1.3.14",
   "release_date": "2026-12-04",
-  "notes": "OmniProcessor 1.3.33: cleanup of the modern TMC report's PDF tables.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.33/OmniProcessor.v1.3.33.zip",
+  "notes": "OmniProcessor 1.3.34: a patched tube count is stored with its whole days.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.34/OmniProcessor.v1.3.34.zip",
   "changelog": [
+    {
+      "version": "1.3.34",
+      "date": "2026-12-04",
+      "changes": [
+        "A tube count patched before its set time or after its pickup is stored with those days whole. CountVault's interactive report printed the set time as the count's start."
+      ]
+    },
     {
       "version": "1.3.33",
       "date": "2026-12-04",
@@ -758,8 +765,8 @@
       ]
     }
   ],
-  "sha256": "ce7381ed37988c7150cc2c22d4477b754d0df5147bfc11a7336beb8746939318",
-  "build": "2026-12-05T01:34:30Z",
+  "sha256": "54cc2d37ef13f009eb206bc8b86d663f2834895ba49011f18d74c42aa0583a9b",
+  "build": "2026-12-05T06:23:11Z",
   "mandatory": false,
-  "signature": "jcSpoxoiktH1xKCwNZArVFCG3aWgCvfvJYDq3helOvXYtLlJwdLOEMQTgCocIRaxOvLiG0sIbM/cZx1ByPnUBA=="
+  "signature": "HWCOzGg+IoTFvpc3W6+4dA+JxkxTaygdgVl72s7EhjA8I4YAHdJ9CSAFlfxoDayEYw0b/TRGUwFVMOjDO0r9BQ=="
 }
