@@ -1,10 +1,18 @@
 {
-  "latest_version": "1.3.35",
-  "min_supported": "1.3.14",
-  "release_date": "2026-12-04",
-  "notes": "OmniProcessor 1.3.35: a tube count with nearly all its traffic in one direction stops Process until you choose one-way or two-way.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.35/OmniProcessor.v1.3.35.zip",
+  "latest_version": "1.3.36",
+  "min_supported": "1.3.36",
+  "release_date": "2026-12-14",
+  "notes": "OmniProcessor 1.3.36: a required security update. Processing and reports work the same as 1.3.35.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.36/OmniProcessor.v1.3.36.zip",
   "changelog": [
+    {
+      "version": "1.3.36",
+      "date": "2026-12-14",
+      "changes": [
+        "A required security update. OmniProcessor checks with CountVault that the computer it runs on is still set up for IDAX work.",
+        "Processing and reports work the same as 1.3.35."
+      ]
+    },
     {
       "version": "1.3.35",
       "date": "2026-12-04",
@@ -773,8 +781,8 @@
       ]
     }
   ],
-  "sha256": "3da3a79388d3d2e2af951799ada73126c2233f9fe32a788861d8af78fe12a16c",
-  "build": "2026-12-05T07:06:05Z",
-  "mandatory": false,
-  "signature": "XC6NNQL9WBiZDlnawlYGe9Z7m5oJmcD6NmE4GtXBRuHAmVFlWVJ9JK0yepkkq8IKLxHANpq094Vm3cCsBaJ2Dw=="
+  "sha256": "3e171b7b6946c1ecda5f01b42e658fc8b20e75248ac9db06e1f42c13c9330162",
+  "build": "2026-12-14T18:13:24Z",
+  "mandatory": true,
+  "signature": "MGZhP8xVyazby/+eU7L6ya9fb18Im+oXxH+wUQ0yCIh3mxsgnUrkXfy2NME3Iu3o42bA6nof4k+WDQ5fvZleCA=="
 }
