@@ -1,10 +1,18 @@
 {
-  "latest_version": "1.3.36",
-  "min_supported": "1.3.36",
+  "latest_version": "1.3.37",
+  "min_supported": "1.3.37",
   "release_date": "2026-12-14",
-  "notes": "OmniProcessor 1.3.36: a required security update. Processing and reports work the same as 1.3.35.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.36/OmniProcessor.v1.3.36.zip",
+  "notes": "OmniProcessor 1.3.37: a required security update. Processing and reports work the same as 1.3.35.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.37/OmniProcessor.v1.3.37.zip",
   "changelog": [
+    {
+      "version": "1.3.37",
+      "date": "2026-12-14",
+      "changes": [
+        "A required security update. When IDAX replaces one of the keys OmniProcessor uses for CountVault, Rainbow or Kapturrit, the app gets the new one by itself.",
+        "Processing and reports work the same as 1.3.35."
+      ]
+    },
     {
       "version": "1.3.36",
       "date": "2026-12-14",
@@ -781,8 +789,8 @@
       ]
     }
   ],
-  "sha256": "3e171b7b6946c1ecda5f01b42e658fc8b20e75248ac9db06e1f42c13c9330162",
-  "build": "2026-12-14T18:13:24Z",
+  "sha256": "aa1ed20644af3780b98ee45d78fc9a1e5644af173441e4c106a1e49f1bea5e57",
+  "build": "2026-12-14T18:46:55Z",
   "mandatory": true,
-  "signature": "MGZhP8xVyazby/+eU7L6ya9fb18Im+oXxH+wUQ0yCIh3mxsgnUrkXfy2NME3Iu3o42bA6nof4k+WDQ5fvZleCA=="
+  "signature": "J49vhIfYFarIAR6ydzAf0YlLlD7FSlHePKuVtAS/9K1Cld1HRVLiYwaEf7oYaaEkYKeCGbytFxHuYz+I2qa9DA=="
 }
