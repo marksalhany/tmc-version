@@ -1,10 +1,18 @@
 {
-  "latest_version": "1.3.38",
+  "latest_version": "1.3.39",
   "min_supported": "1.3.37",
   "release_date": "2026-12-14",
-  "notes": "OmniProcessor 1.3.38: every speed figure now matches the Speed report.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.38/OmniProcessor.v1.3.38.zip",
+  "notes": "OmniProcessor 1.3.39: speed figures match the Speed report in two more cases.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.39/OmniProcessor.v1.3.39.zip",
   "changelog": [
+    {
+      "version": "1.3.39",
+      "date": "2026-12-14",
+      "changes": [
+        "Percent in Pace for both directions is now the share MetroCount prints.",
+        "Counts where one class passes 99,999 vehicles now get their speed figures from the Speed report, not an estimate."
+      ]
+    },
     {
       "version": "1.3.38",
       "date": "2026-12-14",
@@ -798,8 +806,8 @@
       ]
     }
   ],
-  "sha256": "b8833454158e6d6b7e0df68a7b05fe6c07c7d0cbeb5c64af129ac5b156c065fe",
-  "build": "2026-12-15T00:24:36Z",
+  "sha256": "a3e6d3d7c20a4b5419da46c870a811c1fe4f2ae0ffb9137d2f6c9fe507222c4f",
+  "build": "2026-12-15T05:08:03Z",
   "mandatory": false,
-  "signature": "aeodAEEUJyO65Nl0nPuCgnpu+aPAK3Zsgzl14hJT6aqQfj+mjpBkF9reYU03AFpguC5aPXlgJ3vy2moCsampDA=="
+  "signature": "/+RLSIbq2M+THsA/RV10fqmmKTYO/zAc4EjJZHn2lhW9vpvlMaXvblbd2e/AHPHuXo+oT0OGpi+7RKeogobJCg=="
 }
