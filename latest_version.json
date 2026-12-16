@@ -1,10 +1,19 @@
 {
-  "latest_version": "1.3.39",
+  "latest_version": "1.3.40",
   "min_supported": "1.3.37",
-  "release_date": "2026-12-14",
-  "notes": "OmniProcessor 1.3.39: speed figures match the Speed report in two more cases.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.39/OmniProcessor.v1.3.39.zip",
+  "release_date": "2026-12-15",
+  "notes": "OmniProcessor 1.3.40: the TMC graphic says Peds again.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.40/OmniProcessor.v1.3.40.zip",
   "changelog": [
+    {
+      "version": "1.3.40",
+      "date": "2026-12-15",
+      "changes": [
+        "The TMC graphic says Peds again for the crosswalk total. It still counts the bikes riding in the crosswalk.",
+        "Page 1 of every TMC report has a note: Peds include bikes riding in the crosswalk.",
+        "The QC map shows the same crosswalk numbers as the reports. Bikes there are bikes on the road."
+      ]
+    },
     {
       "version": "1.3.39",
       "date": "2026-12-14",
@@ -806,8 +815,8 @@
       ]
     }
   ],
-  "sha256": "a3e6d3d7c20a4b5419da46c870a811c1fe4f2ae0ffb9137d2f6c9fe507222c4f",
-  "build": "2026-12-15T05:08:03Z",
+  "sha256": "44456f48f6493d0bc10a1d7ee102d3c44151237fd24a2be658f79672f0217f8d",
+  "build": "2026-12-15T22:39:06Z",
   "mandatory": false,
-  "signature": "/+RLSIbq2M+THsA/RV10fqmmKTYO/zAc4EjJZHn2lhW9vpvlMaXvblbd2e/AHPHuXo+oT0OGpi+7RKeogobJCg=="
+  "signature": "gl5OnaN30H0yUmg0gmcz6/R7owSwlyREW7IN/ahE+Bs3VNGJUYVUxallnsRx3b1PLt8flTp0l3klyy+VmaayAg=="
 }
