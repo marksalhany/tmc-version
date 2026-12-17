@@ -1,10 +1,19 @@
 {
-  "latest_version": "1.3.40",
+  "latest_version": "1.3.41",
   "min_supported": "1.3.37",
-  "release_date": "2026-12-15",
-  "notes": "OmniProcessor 1.3.40: the TMC graphic says Peds again.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.40/OmniProcessor.v1.3.40.zip",
+  "release_date": "2026-12-16",
+  "notes": "OmniProcessor 1.3.41: two tube sites made from one box stop the run.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.41/OmniProcessor.v1.3.41.zip",
   "changelog": [
+    {
+      "version": "1.3.41",
+      "date": "2026-12-16",
+      "changes": [
+        "Two tube sites made from the same box file for the same days now stop the run. The box names the box files in that pickup folder that no site used.",
+        "Those sites get the warning mark as soon as the files load.",
+        "A tube site processed again replaces its earlier count on CountVault. It no longer matters which computer stored the first one."
+      ]
+    },
     {
       "version": "1.3.40",
       "date": "2026-12-15",
@@ -815,8 +824,8 @@
       ]
     }
   ],
-  "sha256": "44456f48f6493d0bc10a1d7ee102d3c44151237fd24a2be658f79672f0217f8d",
-  "build": "2026-12-15T22:39:06Z",
+  "sha256": "840251325ba4091b817a78623b03760f10833d637661dc44fa76e5620f2d230b",
+  "build": "2026-12-17T00:01:22Z",
   "mandatory": false,
-  "signature": "gl5OnaN30H0yUmg0gmcz6/R7owSwlyREW7IN/ahE+Bs3VNGJUYVUxallnsRx3b1PLt8flTp0l3klyy+VmaayAg=="
+  "signature": "yAKmk762qOtiNEJ1vTmw38nScclcgc51foyJoPFPQDFZZ330hT3PMHI0TQ25ukkLiqpQY3r1lNgqlPY4I8YsCA=="
 }
