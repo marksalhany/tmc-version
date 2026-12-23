@@ -1,10 +1,28 @@
 {
-  "latest_version": "1.3.41",
+  "latest_version": "1.3.42",
   "min_supported": "1.3.37",
-  "release_date": "2026-12-16",
-  "notes": "OmniProcessor 1.3.41: two tube sites made from one box stop the run.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.41/OmniProcessor.v1.3.41.zip",
+  "release_date": "2026-12-23",
+  "notes": "OmniProcessor 1.3.42: tube averages only use the hours that were counted. A new computer sets itself up.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.42/OmniProcessor.v1.3.42.zip",
   "changelog": [
+    {
+      "version": "1.3.42",
+      "date": "2026-12-23",
+      "changes": [
+        "Daily averages on tube reports only use the hours that were counted. Hours without a count were averaged in as zeros before.",
+        "The day the tubes were set and the day they were picked up are left off the reports by themselves.",
+        "A tube count that starts and ends mid day asks if the client wanted it like that. Yes shows it from noon to noon with one full day in the average.",
+        "A tube count with hours missing from a day asks before it processes. Leave the day out or patch the hours.",
+        "The tube peak hour is the same clock hour on the Modern reports, the Classic reports and CountVault.",
+        "Speed reports say 5 mph and over and 10 mph and over everywhere.",
+        "Tube counts on east and west streets print EB and WB on every report.",
+        "MS2 files for streets with one direction keep their dates and times.",
+        "The TMC peak hour factor is the same number on the reports, the project summary and CountVault.",
+        "Each kind of count goes in its own Final Data folder.",
+        "Screenline counts can be volume only.",
+        "A new computer sets itself up. There is no code to type. It gets the newest version first."
+      ]
+    },
     {
       "version": "1.3.41",
       "date": "2026-12-16",
@@ -824,8 +842,8 @@
       ]
     }
   ],
-  "sha256": "840251325ba4091b817a78623b03760f10833d637661dc44fa76e5620f2d230b",
-  "build": "2026-12-17T00:01:22Z",
+  "sha256": "941a184ca0b6c6b743b20e953588b1d56e19d76a7ca2b697ca1ad246a5b3bacb",
+  "build": "2026-12-23T18:56:29Z",
   "mandatory": false,
-  "signature": "yAKmk762qOtiNEJ1vTmw38nScclcgc51foyJoPFPQDFZZ330hT3PMHI0TQ25ukkLiqpQY3r1lNgqlPY4I8YsCA=="
+  "signature": "hiI97lqZcRl9kFGup/cuRdwrJF6tnOfhwd9UcvA3cNU2VYUXdUjGbnZochx3vg+aUAIb6LtDAi4Qd0rwlpGIDw=="
 }
