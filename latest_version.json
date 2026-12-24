@@ -1,10 +1,21 @@
 {
-  "latest_version": "1.3.42",
+  "latest_version": "1.3.43",
   "min_supported": "1.3.37",
-  "release_date": "2026-12-23",
-  "notes": "OmniProcessor 1.3.42: tube averages only use the hours that were counted. A new computer sets itself up.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.42/OmniProcessor.v1.3.42.zip",
+  "release_date": "2026-12-24",
+  "notes": "OmniProcessor 1.3.43: a count you process again is stored once, and TMC reports with 6, 7 and 8 legs keep every table whole on its page.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.43/OmniProcessor.v1.3.43.zip",
   "changelog": [
+    {
+      "version": "1.3.43",
+      "date": "2026-12-24",
+      "changes": [
+        "A count you process again is stored once on CountVault.",
+        "Counts another computer changes during a sync always arrive here with their 15-minute data.",
+        "TMC reports with 6, 7 and 8 legs keep every table whole on its page. A 12-hour count had a table that started with two rows at the bottom of page 2.",
+        "A long 6-leg count is made once. It was made five times before and took 6 minutes.",
+        "The Classic TMC Excel files no longer hold a link to the old macro workbook."
+      ]
+    },
     {
       "version": "1.3.42",
       "date": "2026-12-23",
@@ -842,8 +853,8 @@
       ]
     }
   ],
-  "sha256": "941a184ca0b6c6b743b20e953588b1d56e19d76a7ca2b697ca1ad246a5b3bacb",
-  "build": "2026-12-23T18:56:29Z",
+  "sha256": "0135863ac39e6622b0c367cf84587d6700ea5f2915181e71773a66c643afabe0",
+  "build": "2026-12-24T10:03:44Z",
   "mandatory": false,
-  "signature": "hiI97lqZcRl9kFGup/cuRdwrJF6tnOfhwd9UcvA3cNU2VYUXdUjGbnZochx3vg+aUAIb6LtDAi4Qd0rwlpGIDw=="
+  "signature": "R8RtYmLmRqyg/1+6CUuqZw1USh45jqhbVk1fHZ3qCw8qBSWVjS4A5c2BnRPmotUjjHLJNeqVvAtWcvfFpaPNAw=="
 }
