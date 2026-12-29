@@ -1,10 +1,22 @@
 {
-  "latest_version": "1.3.44",
+  "latest_version": "1.3.45",
   "min_supported": "1.3.37",
   "release_date": "2026-12-28",
-  "notes": "OmniProcessor 1.3.44: when a count doesn't save or comes out all zeros, the run ends on \"Not ready to send\" with the site and the reason. No project summary is made until it's fixed.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.44/OmniProcessor.v1.3.44.zip",
+  "notes": "OmniProcessor 1.3.45: every tube count is checked against its own box before any reports are made. A count with the wrong direction in it or with cars in it twice stops with the site and the reason.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.45/OmniProcessor.v1.3.45.zip",
   "changelog": [
+    {
+      "version": "1.3.45",
+      "date": "2026-12-28",
+      "changes": [
+        "Every tube count is checked against its own box file before any reports are made.",
+        "It stops when a one-way export kept the wrong direction.",
+        "It stops when two boxes each counted the whole road and every car is in the file twice.",
+        "It stops when the check and the pickup file of the same box are both in the export.",
+        "The run names the site and what to do. The other sites go on.",
+        "If you looked at it and the count is right then select the site and use More > Count is right as it is."
+      ]
+    },
     {
       "version": "1.3.44",
       "date": "2026-12-28",
@@ -864,8 +876,8 @@
       ]
     }
   ],
-  "sha256": "c468179b477b1dd02607bbfb0a44366d4189290fa93059b873b5f6f32d21d84b",
-  "build": "2026-12-28T16:57:56Z",
+  "sha256": "5babe4ad9c62b1fadad2c7dd54ea45f841642b75c51c360e7c300cf859ef6d41",
+  "build": "2026-12-29T00:10:44Z",
   "mandatory": false,
-  "signature": "2AvS5FXB1shMa3S80xaFWEtyRC95e4yL5/DTP0ET2lx64sxD+9F0RdgT4UUmUIFR9ANWLAUc3CubXLUq+2EMDg=="
+  "signature": "UaD46q3+uJ0diKvHgFEdrTLVCZ7euBnIEcxsp+hAixDcmvT2PKq8/98xVyggCbIy0aepbLJZJT4V6eHjaEnuAA=="
 }
