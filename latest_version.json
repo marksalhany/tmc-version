@@ -1,10 +1,25 @@
 {
-  "latest_version": "1.3.45",
+  "latest_version": "1.3.46",
   "min_supported": "1.3.37",
-  "release_date": "2026-12-28",
-  "notes": "OmniProcessor 1.3.45: every tube count is checked against its own box before any reports are made. A count with the wrong direction in it or with cars in it twice stops with the site and the reason.",
-  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.45/OmniProcessor.v1.3.45.zip",
+  "release_date": "2026-12-31",
+  "notes": "OmniProcessor 1.3.46: new PDF and Excel reports for screenlines, ramps and driveways. Screenline files from any vendor will load now. Tube directions get checked against the road before you send anything.",
+  "download_url": "https://github.com/marksalhany/tmc-version/releases/download/v1.3.46/OmniProcessor.v1.3.46.zip",
   "changelog": [
+    {
+      "version": "1.3.46",
+      "date": "2026-12-31",
+      "changes": [
+        "New PDF and Excel reports for screenlines, ramps and driveways. They have a drawing of the road, a chart, the peak hours and the vehicle classes.",
+        "Screenline files from any vendor will load now. It asks you when it can't tell what something on the sheet is.",
+        "Each screenline site gets its spot from the project's map. You can check the list before you hit Process.",
+        "An intersection we count again goes to the same spot on CountVault even when the name is different.",
+        "Tube directions get checked against the intersection next to them and our older counts there. It asks if you want to swap them.",
+        "Boxes that were set to south or west read the same in every report now.",
+        "You get a message when a site is missing one of its reports.",
+        "Bellevue speed reports don't start with an empty day anymore when the days in a file were changed by hand.",
+        "The GIS export works with all of our finished reports now."
+      ]
+    },
     {
       "version": "1.3.45",
       "date": "2026-12-28",
@@ -876,8 +891,8 @@
       ]
     }
   ],
-  "sha256": "5babe4ad9c62b1fadad2c7dd54ea45f841642b75c51c360e7c300cf859ef6d41",
-  "build": "2026-12-29T00:10:44Z",
+  "sha256": "2e96fd2ee9c5b7b8d4edd49286bd42ac35a5bab5eb871bb4b4006f4338f1b617",
+  "build": "2027-01-01T05:15:13Z",
   "mandatory": false,
-  "signature": "UaD46q3+uJ0diKvHgFEdrTLVCZ7euBnIEcxsp+hAixDcmvT2PKq8/98xVyggCbIy0aepbLJZJT4V6eHjaEnuAA=="
+  "signature": "/JOK9DolwQZKWgsZJe9uM6/wKgjLQzCGZxe49VmvmgNE0OADDDou07VAWu1h5QOCFv3DPEFrkJcQnOF+F+6hAA=="
 }
